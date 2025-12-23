@@ -1,0 +1,20 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import App from "./App.tsx";
+import { Provider } from "react-redux";
+// import store from './states/store.ts'
+import { store } from "./Reduxtoolkit/Store.ts";
+import { AuthcontextProvider } from "./Login/Authcontext";
+
+
+
+createRoot(document.getElementById("root")!).render(
+  <StrictMode>
+    <Provider store={store}>
+      <AuthcontextProvider>
+        <App />
+      </AuthcontextProvider>
+    </Provider>
+  </StrictMode>
+);

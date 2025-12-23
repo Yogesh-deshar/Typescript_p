@@ -1,0 +1,15 @@
+import { createContext } from "react";
+
+export type Theme = "light" | "dark";
+
+export type ThemeContextValue = {
+  theme: Theme;
+  toggleTheme: () => void;
+};
+
+export const TheamContext = createContext<ThemeContextValue>({
+  theme: "light",
+  toggleTheme: () => {},
+});
+
+
